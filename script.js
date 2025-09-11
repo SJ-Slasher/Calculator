@@ -15,3 +15,6 @@ function calculate() {
     display.value = "Error";
   }
 }
+
+
+//deployment fixed
